@@ -17,6 +17,8 @@ Thread And Database/
 │   ├── PerpustakaanApp.java           # Jendela utama GUI, menu tabel, & aksi baris
 └── README.md
 ```
+# Tampilan Aplikasi
+![Tampilan GUI Sistem Database Perpustakaan](assets/Screenshot%202026-12-23%20014414.png)
 
 ## Skema Database
 
