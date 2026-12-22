@@ -56,7 +56,7 @@ CREATE TABLE `Peminjaman` (
     ON DELETE RESTRICT ON UPDATE CASCADE
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
--- Data contoh (opsional)
+-- Data dummy
 INSERT INTO `Buku` (`nama`, `penulis`, `tanggal_publikasi`) VALUES
   ('Laskar Pelangi', 'Andrea Hirata', '2005-09-01'),
   ('Bumi Manusia', 'Pramoedya Ananta Toer', '1980-08-17'),
